@@ -1,0 +1,528 @@
+{
+  "lab": 4,
+  "classification": {
+    "selected_pipeline": "forest_spline",
+    "metrics": [
+      {
+        "model": "forest",
+        "metric": "balanced_accuracy_score",
+        "value": 0.5364446090914652
+      },
+      {
+        "model": "forest",
+        "metric": "f1_score_macro",
+        "value": 0.5396474945805375
+      },
+      {
+        "model": "forest",
+        "metric": "precision_score_macro",
+        "value": 0.6786182609657567
+      },
+      {
+        "model": "forest",
+        "metric": "recall_score",
+        "value": 0.5364446090914652
+      },
+      {
+        "model": "dummy",
+        "metric": "balanced_accuracy_score",
+        "value": 0.3333333333333333
+      },
+      {
+        "model": "dummy",
+        "metric": "f1_score_macro",
+        "value": 0.23143635321100917
+      },
+      {
+        "model": "dummy",
+        "metric": "precision_score_macro",
+        "value": 0.17725201734643467
+      },
+      {
+        "model": "dummy",
+        "metric": "recall_score",
+        "value": 0.3333333333333333
+      },
+      {
+        "model": "forest_iqr",
+        "metric": "balanced_accuracy_score",
+        "value": 0.5386002303864487
+      },
+      {
+        "model": "forest_iqr",
+        "metric": "f1_score_macro",
+        "value": 0.5368595647682946
+      },
+      {
+        "model": "forest_iqr",
+        "metric": "precision_score_macro",
+        "value": 0.6699385227323148
+      },
+      {
+        "model": "forest_iqr",
+        "metric": "recall_score",
+        "value": 0.5386002303864487
+      },
+      {
+        "model": "forest_log",
+        "metric": "balanced_accuracy_score",
+        "value": 0.529200936253995
+      },
+      {
+        "model": "forest_log",
+        "metric": "f1_score_macro",
+        "value": 0.5240803771122575
+      },
+      {
+        "model": "forest_log",
+        "metric": "precision_score_macro",
+        "value": 0.6485369687530397
+      },
+      {
+        "model": "forest_log",
+        "metric": "recall_score",
+        "value": 0.529200936253995
+      },
+      {
+        "model": "forest_both",
+        "metric": "balanced_accuracy_score",
+        "value": 0.5298857214181737
+      },
+      {
+        "model": "forest_both",
+        "metric": "f1_score_macro",
+        "value": 0.5193551014546576
+      },
+      {
+        "model": "forest_both",
+        "metric": "precision_score_macro",
+        "value": 0.6702521472309394
+      },
+      {
+        "model": "forest_both",
+        "metric": "recall_score",
+        "value": 0.5298857214181737
+      },
+      {
+        "model": "forest_high_corr",
+        "metric": "balanced_accuracy_score",
+        "value": 0.6415971297428659
+      },
+      {
+        "model": "forest_high_corr",
+        "metric": "f1_score_macro",
+        "value": 0.6246159275949399
+      },
+      {
+        "model": "forest_high_corr",
+        "metric": "precision_score_macro",
+        "value": 0.6155301427103214
+      },
+      {
+        "model": "forest_high_corr",
+        "metric": "recall_score",
+        "value": 0.6415971297428659
+      },
+      {
+        "model": "forest_log_high_corr",
+        "metric": "balanced_accuracy_score",
+        "value": 0.6415971297428659
+      },
+      {
+        "model": "forest_log_high_corr",
+        "metric": "f1_score_macro",
+        "value": 0.6246159275949399
+      },
+      {
+        "model": "forest_log_high_corr",
+        "metric": "precision_score_macro",
+        "value": 0.6155301427103214
+      },
+      {
+        "model": "forest_log_high_corr",
+        "metric": "recall_score",
+        "value": 0.6415971297428659
+      },
+      {
+        "model": "forest_iqr_high_corr",
+        "metric": "balanced_accuracy_score",
+        "value": 0.6415971297428659
+      },
+      {
+        "model": "forest_iqr_high_corr",
+        "metric": "f1_score_macro",
+        "value": 0.6246159275949399
+      },
+      {
+        "model": "forest_iqr_high_corr",
+        "metric": "precision_score_macro",
+        "value": 0.6155301427103214
+      },
+      {
+        "model": "forest_iqr_high_corr",
+        "metric": "recall_score",
+        "value": 0.6415971297428659
+      },
+      {
+        "model": "forest_log_iqr_high_corr",
+        "metric": "balanced_accuracy_score",
+        "value": 0.6415971297428659
+      },
+      {
+        "model": "forest_log_iqr_high_corr",
+        "metric": "f1_score_macro",
+        "value": 0.6246159275949399
+      },
+      {
+        "model": "forest_log_iqr_high_corr",
+        "metric": "precision_score_macro",
+        "value": 0.6155301427103214
+      },
+      {
+        "model": "forest_log_iqr_high_corr",
+        "metric": "recall_score",
+        "value": 0.6415971297428659
+      },
+      {
+        "model": "forest_deeper",
+        "metric": "balanced_accuracy_score",
+        "value": 0.6897677432423682
+      },
+      {
+        "model": "forest_deeper",
+        "metric": "f1_score_macro",
+        "value": 0.6876211392992565
+      },
+      {
+        "model": "forest_deeper",
+        "metric": "precision_score_macro",
+        "value": 0.6861604291710529
+      },
+      {
+        "model": "forest_deeper",
+        "metric": "recall_score",
+        "value": 0.6897677432423682
+      },
+      {
+        "model": "forest_categorical",
+        "metric": "balanced_accuracy_score",
+        "value": 0.6944641524646017
+      },
+      {
+        "model": "forest_categorical",
+        "metric": "f1_score_macro",
+        "value": 0.6900318166004701
+      },
+      {
+        "model": "forest_categorical",
+        "metric": "precision_score_macro",
+        "value": 0.6868773825114265
+      },
+      {
+        "model": "forest_categorical",
+        "metric": "recall_score",
+        "value": 0.6944641524646017
+      },
+      {
+        "model": "forest_spline",
+        "metric": "balanced_accuracy_score",
+        "value": 0.7002517898268107
+      },
+      {
+        "model": "forest_spline",
+        "metric": "f1_score_macro",
+        "value": 0.6928419381336735
+      },
+      {
+        "model": "forest_spline",
+        "metric": "precision_score_macro",
+        "value": 0.6879333590768969
+      },
+      {
+        "model": "forest_spline",
+        "metric": "recall_score",
+        "value": 0.7002517898268107
+      },
+      {
+        "model": "forest_tuned",
+        "metric": "balanced_accuracy_score",
+        "value": 0.6988575311014961
+      },
+      {
+        "model": "forest_tuned",
+        "metric": "f1_score_macro",
+        "value": 0.6935737812072148
+      },
+      {
+        "model": "forest_tuned",
+        "metric": "precision_score_macro",
+        "value": 0.6905540798134852
+      },
+      {
+        "model": "forest_tuned",
+        "metric": "recall_score",
+        "value": 0.6988575311014961
+      },
+      {
+        "model": "forest_tuned_original",
+        "metric": "balanced_accuracy_score",
+        "value": 0.595568535584415
+      },
+      {
+        "model": "forest_tuned_original",
+        "metric": "f1_score_macro",
+        "value": 0.6059278370306029
+      },
+      {
+        "model": "forest_tuned_original",
+        "metric": "precision_score_macro",
+        "value": 0.6377713510698433
+      },
+      {
+        "model": "forest_tuned_original",
+        "metric": "recall_score",
+        "value": 0.595568535584415
+      },
+      {
+        "model": "custom_forest_model_dummy",
+        "metric": "balanced_accuracy_score",
+        "value": 0.5327784746588992
+      },
+      {
+        "model": "custom_forest_model_dummy",
+        "metric": "f1_score_macro",
+        "value": 0.5337737718866388
+      },
+      {
+        "model": "custom_forest_model_dummy",
+        "metric": "precision_score_macro",
+        "value": 0.6769444050703043
+      },
+      {
+        "model": "custom_forest_model_dummy",
+        "metric": "recall_score",
+        "value": 0.5327784746588992
+      },
+      {
+        "model": "tuned_iqr_custom_forest_model",
+        "metric": "balanced_accuracy_score",
+        "value": 0.6940736726506396
+      },
+      {
+        "model": "tuned_iqr_custom_forest_model",
+        "metric": "f1_score_macro",
+        "value": 0.689075039914025
+      },
+      {
+        "model": "tuned_iqr_custom_forest_model",
+        "metric": "precision_score_macro",
+        "value": 0.685151649737235
+      },
+      {
+        "model": "tuned_iqr_custom_forest_model",
+        "metric": "recall_score",
+        "value": 0.6940736726506396
+      }
+    ]
+  },
+  "regression": {
+    "selected_pipeline": "forest_deeper_raw",
+    "metrics": [
+      {
+        "model": "pure_forest",
+        "metric": "r2_score",
+        "value": 0.24494745926954797
+      },
+      {
+        "model": "pure_forest",
+        "metric": "mean_absolute_error",
+        "value": 11.52973057972339
+      },
+      {
+        "model": "pure_forest",
+        "metric": "root_mean_squared_error",
+        "value": 13.771566708168303
+      },
+      {
+        "model": "dummy_model",
+        "metric": "r2_score",
+        "value": -0.03742497934375821
+      },
+      {
+        "model": "dummy_model",
+        "metric": "mean_absolute_error",
+        "value": 13.84190101348027
+      },
+      {
+        "model": "dummy_model",
+        "metric": "root_mean_squared_error",
+        "value": 16.142586189573763
+      },
+      {
+        "model": "value_processor_forest",
+        "metric": "r2_score",
+        "value": 0.24494745926954797
+      },
+      {
+        "model": "value_processor_forest",
+        "metric": "mean_absolute_error",
+        "value": 11.52973057972339
+      },
+      {
+        "model": "value_processor_forest",
+        "metric": "root_mean_squared_error",
+        "value": 13.771566708168303
+      },
+      {
+        "model": "high_corr_filter_forest",
+        "metric": "r2_score",
+        "value": 0.2449082726835673
+      },
+      {
+        "model": "high_corr_filter_forest",
+        "metric": "mean_absolute_error",
+        "value": 11.529769225358054
+      },
+      {
+        "model": "high_corr_filter_forest",
+        "metric": "root_mean_squared_error",
+        "value": 13.771924069843143
+      },
+      {
+        "model": "high_corr_filter_value_processor_forest",
+        "metric": "r2_score",
+        "value": 0.2449082726835673
+      },
+      {
+        "model": "high_corr_filter_value_processor_forest",
+        "metric": "mean_absolute_error",
+        "value": 11.529769225358054
+      },
+      {
+        "model": "high_corr_filter_value_processor_forest",
+        "metric": "root_mean_squared_error",
+        "value": 13.771924069843143
+      },
+      {
+        "model": "forest_deeper_raw",
+        "metric": "r2_score",
+        "value": 0.41041086224575685
+      },
+      {
+        "model": "forest_deeper_raw",
+        "metric": "mean_absolute_error",
+        "value": 9.978927758984169
+      },
+      {
+        "model": "forest_deeper_raw",
+        "metric": "root_mean_squared_error",
+        "value": 12.169409360452168
+      },
+      {
+        "model": "forest_deeper_processed",
+        "metric": "r2_score",
+        "value": 0.401417399159531
+      },
+      {
+        "model": "forest_deeper_processed",
+        "metric": "mean_absolute_error",
+        "value": 10.063429187501514
+      },
+      {
+        "model": "forest_deeper_processed",
+        "metric": "root_mean_squared_error",
+        "value": 12.26187283801213
+      },
+      {
+        "model": "forest_genre_year_linear",
+        "metric": "r2_score",
+        "value": 0.38962425826722713
+      },
+      {
+        "model": "forest_genre_year_linear",
+        "metric": "mean_absolute_error",
+        "value": 10.164716807666501
+      },
+      {
+        "model": "forest_genre_year_linear",
+        "metric": "root_mean_squared_error",
+        "value": 12.382074023346954
+      },
+      {
+        "model": "forest_genre_year_cubic",
+        "metric": "r2_score",
+        "value": 0.3784037362599936
+      },
+      {
+        "model": "forest_genre_year_cubic",
+        "metric": "mean_absolute_error",
+        "value": 10.259362145186781
+      },
+      {
+        "model": "forest_genre_year_cubic",
+        "metric": "root_mean_squared_error",
+        "value": 12.495365414883864
+      },
+      {
+        "model": "high_corr_filter_tuned_forest",
+        "metric": "r2_score",
+        "value": 0.5237987071578134
+      },
+      {
+        "model": "high_corr_filter_tuned_forest",
+        "metric": "mean_absolute_error",
+        "value": 8.786109952608902
+      },
+      {
+        "model": "high_corr_filter_tuned_forest",
+        "metric": "root_mean_squared_error",
+        "value": 10.936794416037158
+      },
+      {
+        "model": "original_tuned_forest",
+        "metric": "r2_score",
+        "value": 0.3049309004980475
+      },
+      {
+        "model": "original_tuned_forest",
+        "metric": "mean_absolute_error",
+        "value": 10.942475972109817
+      },
+      {
+        "model": "original_tuned_forest",
+        "metric": "root_mean_squared_error",
+        "value": 13.213222685038431
+      },
+      {
+        "model": "custom_dummy_forest",
+        "metric": "r2_score",
+        "value": 0.2450464088707731
+      },
+      {
+        "model": "custom_dummy_forest",
+        "metric": "mean_absolute_error",
+        "value": 11.540445096626067
+      },
+      {
+        "model": "custom_dummy_forest",
+        "metric": "root_mean_squared_error",
+        "value": 13.770664297005778
+      },
+      {
+        "model": "high_corr_filter_tuned_custom_forest",
+        "metric": "r2_score",
+        "value": 0.5204812091111184
+      },
+      {
+        "model": "high_corr_filter_tuned_custom_forest",
+        "metric": "mean_absolute_error",
+        "value": 8.810171610342897
+      },
+      {
+        "model": "high_corr_filter_tuned_custom_forest",
+        "metric": "root_mean_squared_error",
+        "value": 10.974824364718808
+      }
+    ]
+  }
+}
