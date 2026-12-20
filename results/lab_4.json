@@ -9,16 +9,16 @@
     "test_rows": 18200,
     "best_params": {
       "sklearn": {
-        "forest__max_depth": 14,
+        "forest__max_depth": 10,
         "forest__max_features": 0.5,
-        "forest__min_samples_leaf": 10,
-        "forest__n_estimators": 60
+        "forest__min_samples_leaf": 5,
+        "forest__n_estimators": 30
       },
       "custom": {
-        "forest__max_depth": 14,
+        "forest__max_depth": 10,
         "forest__max_features": 0.5,
-        "forest__min_samples_leaf": 10,
-        "forest__n_estimators": 60
+        "forest__min_samples_leaf": 5,
+        "forest__n_estimators": 30
       }
     },
     "cv_metrics": [
@@ -307,22 +307,22 @@
       {
         "model": "forest_tuned",
         "metric": "balanced_accuracy_score",
-        "value": 0.685822234453283
+        "value": 0.6852202954956654
       },
       {
         "model": "forest_tuned",
         "metric": "f1_score_macro",
-        "value": 0.6801962734478856
+        "value": 0.679046767430996
       },
       {
         "model": "forest_tuned",
         "metric": "precision_score_macro",
-        "value": 0.6792245882516245
+        "value": 0.678250098556534
       },
       {
         "model": "forest_tuned",
         "metric": "recall_score",
-        "value": 0.685822234453283
+        "value": 0.6852202954956654
       },
       {
         "model": "custom_forest_model_dummy",
@@ -347,22 +347,22 @@
       {
         "model": "tuned_iqr_custom_forest_model",
         "metric": "balanced_accuracy_score",
-        "value": 0.6865295295955615
+        "value": 0.6848576802576926
       },
       {
         "model": "tuned_iqr_custom_forest_model",
         "metric": "f1_score_macro",
-        "value": 0.6810297104265288
+        "value": 0.6796585391728893
       },
       {
         "model": "tuned_iqr_custom_forest_model",
         "metric": "precision_score_macro",
-        "value": 0.6802346652415593
+        "value": 0.6794608792366755
       },
       {
         "model": "tuned_iqr_custom_forest_model",
         "metric": "recall_score",
-        "value": 0.6865295295955615
+        "value": 0.6848576802576926
       }
     ]
   },
